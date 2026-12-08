@@ -6,13 +6,13 @@
 
 **🔌 Broker address:** `wss://nirbanmqtt.onrender.com`
 
-<sub>This is an MQTT broker, not a website. Connect to it with an MQTT client. On free hosting, the first connection can take a minute.</sub>
+<sub>This is an MQTT broker, not a website. Connect to it with an MQTT client. The first connection might take some time.</sub>
 
 </div>
 
-Mosquitto behind Nginx in a single Docker image, ready to deploy on Render's free plan.
+A small online message server. Your programs and devices connect to it and send messages to each other, for example a sensor sending its readings to your Python code. This way of sharing messages is called MQTT, and the server in the middle is called a broker.
 
-> ⚠️ Anonymous connections are allowed, so use this for testing and demos, not private data.
+> ⚠️ We allow anonymous connections, so you can connect without a username or password. Others can do the same, so please use it for testing and demos and do not send private data.
 
 ## ✨ Features
 
